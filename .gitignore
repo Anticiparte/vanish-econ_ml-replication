@@ -9,8 +9,10 @@ wheels/
 # Virtual environments
 .venv
 
-# Outputs (regenerable)
-outputs/
+# Outputs (track figures for slides, ignore temp data)
+outputs/**
+!outputs/figures/
+!outputs/figures/*.png
 
 # Jupyter
 .ipynb_checkpoints/

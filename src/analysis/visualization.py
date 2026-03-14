@@ -113,3 +113,24 @@ def plot_subgroup_cate(
     if save:
         fig.savefig(FIGDIR / "subgroup_cate.png", bbox_inches="tight")
     return fig
+
+
+def plot_cate_calibration(
+    cate_true: np.ndarray,
+    cate_estimated: np.ndarray,
+    pearson_r: float,
+    save: bool = True,
+) -> plt.Figure:
+    """Scatter plot of estimated vs true CATE for calibration."""
+    fig, ax = plt.subplots(figsize=(5, 5))
+    ax.scatter(cate_true, cate_estimated, alpha=0.4, s=15)
+    lims = [min(cate_true.min(), cate_estimated.min()),
+            max(cate_true.max(), cate_estimated.max())]
+    ax.plot(lims, lims, "r--", linewidth=1)
+    ax.set_xlabel("True CATE")
+    ax.set_ylabel("Estimated CATE")
+    ax.set_title(f"CATE Calibration (r={pearson_r:.2f})")
+    fig.tight_layout()
+    if save:
+        fig.savefig(FIGDIR / "cate_calibration.png", bbox_inches="tight")
+    return fig
