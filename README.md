@@ -29,6 +29,8 @@ src/models/        → CausalForestDML wrapper
 src/analysis/      → heterogeneity tests + visualization
 notebooks/         → main analysis notebook
 outputs/figures/   → generated plots
+references/        → original VANISH paper (Gordon et al., JAMA 2016)
+slides.md          → Marp presentation (funding application)
 ```
 
 See [architecture.md](architecture.md) for full details.

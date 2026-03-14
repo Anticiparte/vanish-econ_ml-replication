@@ -24,6 +24,7 @@ vanish-econ_ml-replication/
 │   └── figures/                 # Generated plots
 ├── references/                  # Paper references
 ├── guide.md                     # Results interpretation
+├── slides.md                    # Marp presentation (funding pitch)
 ├── architecture.md              # This file
 ├── pyproject.toml               # Dependencies (uv)
 └── README.md
