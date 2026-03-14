@@ -33,6 +33,7 @@ style: |
     display: block;
     margin: 0 auto;
   }
+
 ---
 
 <!--
@@ -68,7 +69,7 @@ Pero un efecto promedio nulo puede esconder:
 
 # Medicina de precisión: del ATE al CATE
 
-![center w:800](outputs/figures/cate_distribution.png)
+![center w:800](../outputs/figures/cate_distribution.png)
 
 El **CATE** (Conditional Average Treatment Effect) estima un efecto individualizado por paciente, no un promedio global.
 
@@ -131,7 +132,7 @@ _color: #e8e8e8
 
 # El potasio domina la heterogeneidad
 
-![center w:700](outputs/figures/feature_importance.png)
+![center w:700](../outputs/figures/feature_importance.png)
 
 El causal forest identifica **potasio** como el driver #1 del efecto heterogéneo — consistente con el análisis original del paper.
 
@@ -139,7 +140,7 @@ El causal forest identifica **potasio** como el driver #1 del efecto heterogéne
 
 # SHAP: explicabilidad del modelo causal
 
-![center w:700](outputs/figures/shap_summary.png)
+![center w:700](../outputs/figures/shap_summary.png)
 
 Potasio alto empuja el CATE hacia abajo (menos beneficio), potasio bajo hacia arriba (más beneficio).
 
@@ -147,7 +148,7 @@ Potasio alto empuja el CATE hacia abajo (menos beneficio), potasio bajo hacia ar
 
 # Relación CATE vs. Potasio
 
-![center w:750](outputs/figures/cate_vs_potassium.png)
+![center w:750](../outputs/figures/cate_vs_potassium.png)
 
 A mayor K+ basal, menor beneficio de vasopresina. Umbral clínico ~4.5 mEq/L.
 
@@ -155,7 +156,7 @@ A mayor K+ basal, menor beneficio de vasopresina. Umbral clínico ~4.5 mEq/L.
 
 # Subgrupos clínicos por potasio
 
-![center w:600](outputs/figures/subgroup_cate.png)
+![center w:600](../outputs/figures/subgroup_cate.png)
 
 | Subgrupo | CATE medio | Interpretación |
 |----------|-----------|----------------|
@@ -167,7 +168,7 @@ A mayor K+ basal, menor beneficio de vasopresina. Umbral clínico ~4.5 mEq/L.
 
 # Test de heterogeneidad: Kendall tau
 
-![center w:700](outputs/figures/quintile_effects.png)
+![center w:700](../outputs/figures/quintile_effects.png)
 
 **Kendall $\tau$ = 1.0, p = 0.017** — la diferencia crece monótonamente de Q1 (-40%) a Q5 (+34%). El efecto "nulo" promedio esconde heterogeneidad real.
 
@@ -175,7 +176,7 @@ A mayor K+ basal, menor beneficio de vasopresina. Umbral clínico ~4.5 mEq/L.
 
 # Validación: CATE estimado vs. verdadero
 
-![center w:550](outputs/figures/cate_calibration.png)
+![center w:550](../outputs/figures/cate_calibration.png)
 
 Correlación r = 0.50 — razonable para n=408 con outcome binario. El modelo captura dirección y ranking (*shrinkage towards zero* esperado).
 
@@ -225,11 +226,11 @@ _color: #e8e8e8
 # Stack técnico reproducible
 
 ```
-src/data/simulate.py          → Generación de datos sintéticos
-src/models/causal_forest.py   → CausalForestDML (econml)
-src/analysis/heterogeneity.py → Tests estadísticos
-src/analysis/visualization.py → Figuras publicables
-notebooks/                    → Análisis completo end-to-end
+src/data/simulate.py          # Generación de datos sintéticos
+src/models/causal_forest.py   # CausalForestDML (econml)
+src/analysis/heterogeneity.py # Tests estadísticos
+src/analysis/visualization.py # Figuras publicables
+notebooks/                    # Análisis completo end-to-end
 ```
 
 - **Python 3.12** + `uv` (gestión de dependencias)
@@ -265,10 +266,4 @@ _paginate: false
 
 Código disponible en el repositorio del proyecto
 
-<small>
-
-Gordon AC et al. *JAMA* 2016;316(5):509–518. doi:10.1001/jama.2016.10485
-Athey S, Imbens G. *Ann Stat* 2019. Generalized Random Forests.
-Chernozhukov V et al. *Econometrics J* 2018. Double/Debiased ML.
-
-</small>
+Gordon AC et al. *JAMA* 2016. Athey & Imbens, *Ann Stat* 2019. Chernozhukov et al. *Econometrics J* 2018.

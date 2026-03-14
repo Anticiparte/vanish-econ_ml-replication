@@ -22,10 +22,13 @@ vanish-econ_ml-replication/
 │   └── 01_vanish_replication.ipynb  # Main analysis notebook
 ├── outputs/
 │   └── figures/                 # Generated plots
-├── references/                  # Paper references
-├── guide.md                     # Results interpretation
-├── slides.md                    # Marp presentation (funding pitch)
-├── architecture.md              # This file
+├── references/                  # Original papers (PDFs)
+├── reports/
+│   ├── slides.md                # Marp presentation (funding pitch)
+│   └── slides.pdf               # Exported PDF
+├── docs/
+│   ├── architecture.md          # This file
+│   └── guide.md                 # Results interpretation
 ├── pyproject.toml               # Dependencies (uv)
 └── README.md
 ```

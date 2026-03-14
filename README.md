@@ -24,16 +24,18 @@ null average hides clinically significant heterogeneity:
 ## Project Structure
 
 ```
-src/data/          → simulated trial data (n=408)
-src/models/        → CausalForestDML wrapper
-src/analysis/      → heterogeneity tests + visualization
-notebooks/         → main analysis notebook
-outputs/figures/   → generated plots
-references/        → original VANISH paper (Gordon et al., JAMA 2016)
-slides.md          → Marp presentation (funding application)
+├── src/
+│   ├── data/            # simulated trial data (n=408)
+│   ├── models/          # CausalForestDML wrapper
+│   └── analysis/        # heterogeneity tests + visualization
+├── notebooks/           # main analysis notebook
+├── outputs/figures/     # generated plots
+├── references/          # original VANISH paper (Gordon et al., JAMA 2016)
+├── reports/             # slides and presentations
+└── docs/                # architecture, guides
 ```
 
-See [architecture.md](architecture.md) for full details.
+See [docs/architecture.md](docs/architecture.md) for full details.
 
 ## Requirements
 
