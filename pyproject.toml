@@ -1,0 +1,18 @@
+[project]
+name = "vanish-econ-ml-replication"
+version = "0.1.0"
+description = "Causal forest replication of VANISH trial heterogeneous treatment effects"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "econml>=0.16.0",
+    "jupyter>=1.1.1",
+    "llvmlite==0.44.0",
+    "matplotlib>=3.10.8",
+    "numba==0.61.2",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.6.1",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "shap>=0.48.0",
+]
