@@ -9,13 +9,19 @@ wheels/
 # Virtual environments
 .venv
 
-# Outputs (track figures for slides, ignore temp data)
+# Outputs (figures tracked for slides; regenerable via notebook)
 outputs/**
 !outputs/figures/
 !outputs/figures/*.png
 
+# Reports (track source, not compiled PDF)
+reports/*.pdf
+
 # Jupyter
 .ipynb_checkpoints/
+
+# Linter
+.ruff_cache/
 
 # OS
 .DS_Store

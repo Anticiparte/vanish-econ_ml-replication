@@ -3,7 +3,6 @@
 import numpy as np
 import pandas as pd
 
-
 FEATURE_NAMES = [
     "age",
     "apache_ii",

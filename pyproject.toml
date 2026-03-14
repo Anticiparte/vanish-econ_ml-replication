@@ -6,14 +6,28 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "econml>=0.16.0",
-    "numpy>=1.26.0",
     "jupyter>=1.1.1",
     "llvmlite==0.44.0",
     "matplotlib>=3.10.8",
     "numba==0.61.2",
+    "numpy>=1.26.0",
     "pandas>=2.3.3",
     "scikit-learn>=1.6.1",
     "scipy>=1.17.1",
     "seaborn>=0.13.2",
     "shap>=0.48.0",
 ]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
